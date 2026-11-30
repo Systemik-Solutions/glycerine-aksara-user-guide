@@ -17,6 +17,14 @@ administrator from the [Ink masks](#generating-masks-administrators) dialog.
 
 Deleting an image deletes its mask with it.
 
+[Replacing an image file](/editor/images#replacing-an-image-file) discards the old mask and queues
+a new one for the new pixels, even when the image dimensions are unchanged. Fit to ink becomes
+available again once the new mask is ready. You can continue drawing and
+[moving existing outlines](/editor/aksaras#moving-aksaras-together) while you wait.
+
+If a mask is already queued or processing, image replacement is refused. Wait for generation to
+finish, then retry the replacement.
+
 ## What contributors see
 
 The **Outline** section at the top of the akṣara editor reflects the state of the current image's

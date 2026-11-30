@@ -27,8 +27,20 @@ Tokens & Lines, for instance, they are shaded by how much of each akṣara has a
 word.
 
 **Switching modes clears the current selection**, deliberately — a selected akṣara and a selected
-token are different kinds of thing. If you have unsaved changes, you are asked before the switch
-goes through.
+token are different kinds of thing. If you have an unsaved inspector draft, you are asked before the
+switch goes through. Pending moves follow the separate rules below.
+
+### Moving outlines in Akṣaras mode
+
+**Move akṣaras** is a tool within Akṣaras mode, opened by the four-arrow button below **Draw** on
+the image. It replaces the right pane with group-move controls and temporarily disables selection
+from the akṣara table. Use it to realign outlines after
+[replacing an image](/editor/images#replacing-an-image-file). See
+[Moving akṣaras together](/editor/aksaras#moving-aksaras-together).
+
+Save or cancel a pending move before changing image, edition, or header mode: those switches
+discard it **without prompting**. Leaving with **Exit move mode** or the active Move button asks
+before discarding a pending move.
 
 ## The header
 
@@ -47,8 +59,11 @@ collections live. Beside it, the text you have open and, under it in smaller typ
 
 ## Saving
 
-Nothing in the Editor saves as you type. Each inspector has its own **Save** and **Cancel**, and
-until you press Save the change exists only on screen.
+Workspace edits are not saved as you type. Each inspector has its own **Save** and **Cancel**, and
+until you press Save the change exists only on screen. In Manage,
+[replacing an image file](/editor/images#replacing-an-image-file) takes effect when you confirm
+**Replace**, independently of Save for its name and description.
 
-Anything that would throw a draft away — switching mode, switching edition, closing Manage —
-stops and asks first.
+Actions that would discard an inspector draft — switching mode, switching edition, closing Manage —
+ask first. A pending **Move akṣaras** placement has the different switching behaviour described
+above: save it before navigating away.

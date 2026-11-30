@@ -23,7 +23,7 @@ middle of an akṣara.
 
 ## Drawing an akṣara
 
-In **Akṣaras** mode, the round button at the top left of the image arms the polygon tool. Then:
+In **Akṣaras** mode, the round **Draw** button at the top left of the image arms the polygon tool. Then:
 
 1. **Click once for each point** around the sign.
 2. **Close the shape** by clicking the first point again, or double-clicking.
@@ -99,12 +99,62 @@ Click its outline on the image, or a cut-out in the akṣara table. The editor o
 outline grows **vertex handles** — drag them to correct the shape. Geometry and graphemes are saved
 together by the pane's **Save**.
 
+Dragging the body of a selected outline pans the image. To move the whole outline, use
+[Move akṣaras](#moving-aksaras-together).
+
 [Fit to ink](#fitting-the-outline-to-the-ink) works here too, taking the existing outline as the
 area to search. An akṣara outlined in several parts comes back as a single outline.
 
 **Delete** removes the akṣara. Any token using its graphemes loses them.
 
 ![An akṣara selected for editing, with vertex handles on its outline](/images/editor/aksara-selected.jpg)
+
+## Moving akṣaras together
+
+After [replacing a reconstructed image](/editor/images#replacing-an-image-file), a fragment may have
+moved while its akṣara outlines stayed in their old positions. **Move akṣaras** lets you reposition
+one outline or a group on the **current image of the current edition**. It preserves the shapes,
+their spacing, graphemes, and token links; it translates them without rotating or resizing them.
+Other editions must be realigned separately by their owners.
+
+1. Choose **Akṣaras** in the header. Save or cancel any open akṣara edit and finish or cancel drawing.
+2. Click **Move akṣaras**, the four-arrow button directly below **Draw** at the top left of the image.
+   The right pane becomes **Move akṣaras**, with instructions and a count of selected signs.
+3. Select the akṣaras to move using the gestures below. Selected outlines are amber.
+4. Drag any selected akṣara to move the whole group. The right pane reports **Moved by … px**,
+   horizontally then vertically. Positive values mean right and down. The group stops at the image
+   edges; it cannot be dragged outside the picture.
+5. Press **Save** to store the placement, or **Cancel** to restore the previous positions. Save moves
+   the whole group together and clears the selection; Cancel keeps the selection for another try.
+   Move mode stays open, so you can repeat for the next fragment.
+
+| Gesture | What it does |
+| --- | --- |
+| **Click an akṣara** | Selects that akṣara alone |
+| **Ctrl + click** (Mac: **⌘ + click**) | Adds an akṣara to the selection, or removes it |
+| **Shift + drag** | Draws a selection box, replacing the selection |
+| **Ctrl + Shift + drag** (Mac: **⌘ + Shift + drag**) | Adds the akṣaras inside the box |
+| **Drag a selected akṣara** | Moves the whole selected group |
+| **Drag elsewhere** without Shift | Pans the image |
+| **Esc** | Clears the selection when no move is pending |
+
+A box selects only akṣaras **fully enclosed** by it. If an akṣara has several outlines, all its
+parts must fit inside the box, and they move as one sign. Panning does not change the selection.
+
+Once you have moved the group, the selection is locked until you **Save** or **Cancel**. You can
+still drag the group again or pan to check its placement. If saving fails, the error appears in the
+right pane and the pending placement stays on screen; try **Save** again or **Cancel**.
+
+Drawing is disabled during Move mode. The akṣara table still highlights signs when you hover over
+them, but clicking rows or cut-outs does not select anything or open the akṣara editor.
+
+To leave, click **Exit move mode** in the right pane, or click the active **Move akṣaras** button
+again. If a move is pending, choose **Discard** or **Keep editing** when asked.
+
+::: warning Save before switching away
+Switching image, edition, or header mode exits Move mode and discards an unsaved move **without
+asking**. Save or Cancel before switching. These switches do not cancel a save already sent.
+:::
 
 ## The akṣara table
 
@@ -114,7 +164,8 @@ a cut-out — the same sign chart the Viewer offers, built as you work.
 - **Search** filters by whole akṣara, comma-separated: `ta, ṭa, da, ḍa`.
 - **Polygon** switches the cut-outs between a padded rectangle and the traced outline.
 - **Clicking a row** highlights every instance of that reading on the image; **clicking a cut-out**
-  selects that one instance and opens it for editing.
+  selects that one instance and opens it for editing. These click actions are disabled in
+  [Move mode](#moving-aksaras-together).
 
 Blank cut-outs are akṣaras with no surviving ink — restorations, whose outline is a placeholder
 rather than a trace.

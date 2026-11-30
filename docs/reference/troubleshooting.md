@@ -42,7 +42,7 @@ outlined on it lose their canvas. See
 
 **Over 50 MB is refused.** That is a per-file limit; compress or downsample before uploading.
 
-**Only JPEG, PNG, TIFF, GIF, and BMP are accepted.** Anything else is rejected before the transfer
+**Only JPEG and PNG are accepted.** Anything else is rejected before the transfer
 starts.
 
 **A stalled transfer can be resumed.** Uploads are resumable — retrying the same file continues from
@@ -52,6 +52,31 @@ where it stopped rather than starting over, so a dropped connection is not a rea
 storage, then the image is registered against the text and handed to the image server. A failure in
 the second step leaves you with a completed progress bar and no image. Upload it again; the orphaned
 bytes are harmless.
+
+## An image replacement is refused
+
+**Neither dimension may shrink.** The new width and height must each be at least the current size,
+even if there are no annotated akṣaras. Cancel and choose a suitable JPEG or PNG up to 50 MB. See
+[Replacing an image file](/editor/images#replacing-an-image-file).
+
+**An ink mask is queued or being generated.** Wait a few minutes, then use **Retry** in the Image
+file section. Replacement cannot proceed while that job is in progress.
+
+**The image was changed by another request.** Reload and check the current image before trying
+again.
+
+## Outlines are in the wrong place after replacing an image
+
+Replacement keeps every akṣara at its old pixel coordinates. If a fragment moved within the
+picture, use [Move akṣaras](/editor/aksaras#moving-aksaras-together) to select its outlines and drag
+them into place. Repeat in each affected edition; moving a group updates only the current edition.
+The tool preserves shapes and spacing, so it cannot correct a rotation or change of scale.
+
+**I cannot select from the akṣara table.** While Move mode is active, select on the image. Exit
+Move mode to resume normal table selection and vertex editing.
+
+**My unsaved move disappeared.** Switching image, edition, or header mode discards a pending move
+without asking. Save or Cancel in the move panel before switching.
 
 ## Changes are not saving
 
