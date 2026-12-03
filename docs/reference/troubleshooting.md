@@ -80,9 +80,13 @@ without asking. Save or Cancel in the move panel before switching.
 
 ## Changes are not saving
 
-**You can only change your own material.** Ownership is enforced in the database, not the interface,
-so an edition or text belonging to someone else will not accept edits. There is no co-editing and no
-way to transfer ownership. See [Editorial responsibility](/concepts/editions#editorial-responsibility).
+**Check your editing access.** You can edit your own editions and those shared with you. The
+parent text and images are read-only for collaborators. If the share has ended, ask the edition
+owner to restore access. See [Sharing an edition](/editor/sharing-editions).
+
+**Someone may have saved a competing change.** Use **Load latest**, review the current values and
+your draft, then retry the change you want to keep. See
+[Work at the same time](/editor/sharing-editions#work-at-the-same-time).
 
 **A lemma under review is locked.** While a submission is pending it cannot be edited by anyone,
 including you. Withdraw it if you need to change it.

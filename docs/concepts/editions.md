@@ -34,17 +34,13 @@ and no notion of one edition superseding another.
 
 ## Editorial responsibility
 
-An edition has exactly one owner: the account that created it. Nobody else can alter it, and no
-administrator merges other people's readings into a house version.
+An edition has one owner, the account that created it. The owner can grant other registered
+editors access to edit the same reading and retains control of publication, sharing and deletion.
+See [Sharing an edition](/editor/sharing-editions).
 
-That means an edition is attributable in the ordinary scholarly sense, and it is what a citation
-should name. The Viewer's report puts the editor in the masthead for this reason. Cite the edition
-and its editor; the Viewer is only the display. See
+Cite the edition and its editor. The Viewer's report names the editor in the masthead. In the
+Editor, **Last updated by** identifies who made the most recent saved change. See
 [Sharing and Citing](/viewer/sharing-and-citing#citing-an-edition).
-
-::: No co-editing
-An edition cannot have shared write access.  The ability to transfer an edition to another
-account has not yet been implemented :::
 
 ## Versions and revisions
 
@@ -72,4 +68,5 @@ The ability to clone an Edition for another account has not yet been implemented
 
 - [The Data Model](/concepts/data-model) — where editions sit in the chain.
 - [Editions](/editor/editions) — creating and managing them.
+- [Sharing an edition](/editor/sharing-editions) — working with other editors.
 - [Publishing an Edition](/editor/publishing) — the two visibility flags.

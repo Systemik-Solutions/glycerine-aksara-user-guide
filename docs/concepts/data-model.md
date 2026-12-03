@@ -103,16 +103,13 @@ It is also why a vocabulary can be extended without changing the applications.
 
 ## Ownership and visibility
 
-Collections, texts, and editions each have exactly one owner and a public flag. The rule the
-applications enforce:
+Collections, texts and editions each have one owner and a public flag. In the Editor, owners can
+access their own material and grant collaborators editing access to individual editions. A
+designated collaborator can edit the edition and view its text and images. See
+[Sharing an edition](/editor/sharing-editions).
 
-- **You see your own material always**, whether or not it is public.
-- **You see other people's material only if it is public.**
-- **You can change only your own.**
-
-This is enforced in the database, not in the interface, so it holds identically for the Editor, the
-Viewer, and the [IIIF endpoints](/concepts/iiif) — an anonymous request to the API sees exactly what
-an anonymous visitor to the Viewer sees.
+Public visibility controls what readers can access anonymously in the Viewer and the
+[IIIF endpoints](/concepts/iiif).
 
 The flags also compound. An edition is only reachable by a reader if the edition *and* its text are
 both public; a public edition of a private text stays invisible. See

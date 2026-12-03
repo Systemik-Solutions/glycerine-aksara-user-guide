@@ -101,6 +101,7 @@ export default defineConfig({
         {
           text: 'Publishing and Collaboration',
           items: [
+            { text: 'Sharing an Edition', link: '/editor/sharing-editions' },
             { text: 'Publishing an Edition', link: '/editor/publishing' },
             { text: 'How Editions Appear in the Viewer', link: '/editor/viewer-preview' },
             { text: 'Notifications', link: '/editor/notifications' },

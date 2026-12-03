@@ -8,9 +8,9 @@ across an edition.
 
 ## Choosing one
 
-In the token inspector, the **Lemma** field searches the lemmas available to you — the canonical
-ones, plus your own, minus any that have been deprecated. **Details** opens the selected lemma;
-**+ New lemma** creates one.
+In the token inspector, the **Lemma** field searches eligible canonical and private lemmas.
+**Details** opens the selected lemma. In your own editions, **+ New lemma** creates one. The private
+lemmas available to the picker depend on whether the edition is shared.
 
 The dropdown searches in two modes, switched at the top of the open list:
 
@@ -23,6 +23,13 @@ Both match from the *start* of the value, not anywhere inside it. Sanskrit mode 
 you know the word but not how this edition spells it — it is the reason the cognate is a recorded
 value rather than a note. The mode stays where you put it as you work through one token after
 another; the search text does not.
+
+## Lemmas in shared editions
+
+For new or changed token links in a shared edition, the picker offers eligible canonical lemmas
+and the edition owner's private lemmas. Collaborators can view and link the owner's private lemmas
+and can ask the owner to create a new one. See
+[What collaborators can edit](/editor/sharing-editions#what-collaborators-can-edit).
 
 ## The fields
 
@@ -50,8 +57,9 @@ applies. Opening an existing lemma never does this — only your own change to t
 
 This is the part of the Editor worth understanding before you create your fiftieth lemma.
 
-**A lemma you create is private to you.** You can use it, edit it, and delete it; nobody else can see
-it or link a token to it. The form says so: *Only you can use this lemma.*
+**A private lemma belongs to the account that created it.** Its owner can use it, edit it and
+delete it. Sharing an edition lets collaborators view and link the edition owner's private lemmas
+within that edition.
 
 **Submitting it for review** offers it for promotion. While the request is pending the lemma is
 **locked** — the fields grey out, and a strip at the top of the form says when you submitted it. You

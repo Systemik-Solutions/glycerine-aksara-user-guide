@@ -1,8 +1,8 @@
 # Editions
 
-An **edition** is one scholar's reading of a text. A single manuscript can carry several — a
-published edition, a working one, a colleague's — and each holds its own akṣaras, tokens, and
-sequences. They share only the images.
+An **edition** is a reading of a text. A single manuscript can carry several readings, and each
+edition holds its own akṣaras, tokens and sequences. All editions of a text use its manuscript
+images. An edition owner can invite other editors to work on the same reading.
 
 ## Creating one
 
@@ -33,7 +33,8 @@ expected starting point; see [How an Edition Is Built](/editor/transcription-wor
 | --- | --- |
 | **Open in editor** | Loads the edition into the workspace. Double-clicking the row does the same |
 | **Edit** (pencil) | Reopens the form above |
-| **Public** | Publishes the edition — see [Publishing an Edition](/editor/publishing) |
-| **⋮** → Delete edition… | Removes the edition and everything in it. Cannot be undone |
+| **Public** | Lets the owner set the edition's visibility. See [Publishing an Edition](/editor/publishing) |
+| **⋮** → **Share edition** | Lets the owner grant and remove editing access. See [Sharing an edition](/editor/sharing-editions) |
+| **⋮** → **Delete edition…** | Lets the owner remove the edition and everything in it. Cannot be undone |
 
 Deleting an edition does not touch the text or its images, and does not touch any other edition.

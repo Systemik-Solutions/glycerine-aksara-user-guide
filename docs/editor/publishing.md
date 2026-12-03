@@ -11,6 +11,9 @@ Until both are set, the edition exists only in the Editor. The **Share** menu in
 which one is missing — its items are disabled, and hovering explains: *This text is private. Make the
 text public to open it in the Viewer.*
 
+Owners can give registered collaborators editing access while an edition is private. Use **Share
+edition** on the edition row to do this. See [Sharing an edition](/editor/sharing-editions).
+
 ## Why two
 
 They control different things. A public text makes the manuscript and its images available; a public
@@ -35,8 +38,9 @@ Worth checking:
 
 ## Unpublishing
 
-Turning either switch off withdraws the edition. Existing links stop resolving. Nothing is deleted,
-and turning it back on restores access.
+Turning either switch off withdraws the edition from the Viewer and its public links stop
+resolving. Use **Remove access** in the sharing form to end a collaborator's editing access. See
+[Remove access](/editor/sharing-editions#remove-access).
 
 ## Deleting
 

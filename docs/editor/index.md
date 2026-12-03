@@ -5,8 +5,8 @@ akṣara on the manuscript image, say which graphemes it is written with, group 
 words, and arrange the words into the structure of the text. What comes out the other end is what
 readers see in the [Viewer](/viewer/).
 
-Unlike the Viewer, the Editor requires an account, and everything you create belongs to you until
-you choose to publish it.
+The Editor requires an account. You can work on your own editions and on editions that other
+owners share with you.
 
 ## What you work on
 
@@ -15,7 +15,7 @@ The Editor holds five kinds of thing, each built out of the one before it:
 | | What it is |
 | --- | --- |
 | **Text** | A manuscript — its CKM identifier, its title, and its images |
-| **Edition** | One scholar's reading of that text. A text can carry several |
+| **Edition** | A reading of that text. A text can carry several, and an edition can have collaborators |
 | **Akṣara** | One written sign, outlined on the image and spelled as a sequence of graphemes |
 | **Token** | A word: a run of graphemes drawn from one or more akṣaras, with a lemma and inflection |
 | **Sequence** | An editorial unit — a section, a verse — built from tokens, carrying translation and chāyā |
@@ -26,7 +26,10 @@ is fixed: outline before you lemmatise, lemmatise before you structure. See
 
 ## What is shared and what is yours
 
-Most of what you make is private to you and to the edition you made it in. Two things are not:
+New editions start private. Owners can give registered users editing access while the edition is
+private. See [Sharing an edition](/editor/sharing-editions).
+
+The Editor also draws on shared reference data:
 
 - **The grapheme catalogue** and the vocabularies for clarity, obscuration, text-critical marks, and
   grammar are fixed reference data, the same for everyone.
@@ -41,3 +44,4 @@ Most of what you make is private to you and to the edition you made it in. Two t
 - Starting a new manuscript: [Texts](/editor/texts) → [Images](/editor/images) →
   [Editions](/editor/editions).
 - Ready to transcribe: [How an Edition Is Built](/editor/transcription-workflow).
+- Working with another editor: [Sharing an edition](/editor/sharing-editions).

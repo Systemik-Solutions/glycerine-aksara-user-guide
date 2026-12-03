@@ -86,10 +86,9 @@ the editor's full restored reading; hybrid falls between, marking restorations i
 
 ## Edition
 
-One scholar's reading of one [text](#text): its akṣaras, word division, lemmatisation, structure,
-translation, and chāyā. Owned by exactly one account, never co-edited, and never merged with
-another. A text may carry any number of editions and none ranks above the rest. See
-[Editions](/concepts/editions).
+A reading of one [text](#text), including its akṣaras, word division, lemmatisation, structure,
+translation and chāyā. Each edition has one owner, who can share editing access with collaborators.
+A text may carry several independent editions. See [Editions](/concepts/editions).
 
 ## Grapheme
 

@@ -23,8 +23,8 @@ A lemma has an owner, and *approval means losing it*:
 
 | State | Owner | Who can use it | Who can change it |
 | --- | --- | --- | --- |
-| **Private** | You | You | You |
-| **Pending review** | You | You | Nobody — it is locked while under review |
+| **Private** | You | You and collaborators in your shared editions | You |
+| **Pending review** | You | You and collaborators in your shared editions | Nobody while it is under review |
 | **Canonical** | Nobody | Everyone | Administrators |
 | **Deprecated** | Nobody | Existing tokens keep it; it cannot be chosen afresh | Administrators |
 
@@ -36,7 +36,8 @@ has stopped being your draft and become shared infrastructure.
 
 The exchange is deliberate: you give up unilateral control and get, in return, a headword that other
 editors' work will attach to. A private lemma keeps you editing freely at the price of being a
-private note. See [Lemmas](/editor/lemmas#private-canonical-and-the-road-between).
+private note. Collaborators can link the edition owner's private lemmas within that shared
+edition. See [Lemmas in shared editions](/editor/lemmas#lemmas-in-shared-editions).
 
 Deprecation exists because canonical lemmas cannot simply be deleted — tokens in other people's
 editions may depend on them. Retiring one keeps every existing link intact while removing it from
