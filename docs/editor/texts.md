@@ -1,7 +1,7 @@
 # Texts
 
-A **text** is a manuscript. It holds the images, and it owns the editions made from them. Before you
-can transcribe anything you need a text with at least one image on it.
+A **text** is a manuscript. It holds the images used by its editions. Before you can transcribe
+anything you need a text with at least one image on it.
 
 ## Creating one
 
@@ -48,6 +48,10 @@ together. The Viewer does not display it yet.
 - **[Editions](/editor/editions)** — the readings made from this manuscript.
 - **[Images](/editor/images)** — the manuscript images themselves.
 - **[Collections](/editor/collections)** — which collections this text belongs to.
+- **[Share](/editor/sharing-texts)** — let registered collaborators create editions of a text you own.
+
+For collaborators, **Overview** and **Images** are read-only. **Collections** and **Share** are
+available to the text owner.
 
 ## Making a text public
 

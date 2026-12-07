@@ -7,6 +7,8 @@ images. An edition owner can invite other editors to work on the same reading.
 ## Creating one
 
 In [Manage](/editor/opening) → **Texts** → **Editions**, use **New edition**.
+You can create an edition on a text you own or a [text shared with you](/editor/sharing-texts). The
+new edition belongs to you.
 
 ![Creating a new edition](/images/editor/new-edition.jpg)
 
@@ -35,6 +37,10 @@ expected starting point; see [How an Edition Is Built](/editor/transcription-wor
 | **Edit** (pencil) | Reopens the form above |
 | **Public** | Lets the owner set the edition's visibility. See [Publishing an Edition](/editor/publishing) |
 | **⋮** → **Share edition** | Lets the owner grant and remove editing access. See [Sharing an edition](/editor/sharing-editions) |
-| **⋮** → **Delete edition…** | Lets the owner remove the edition and everything in it. Cannot be undone |
+| **⋮** → **Delete edition…** | Lets the edition owner or text owner remove the edition and everything in it. Cannot be undone |
+
+If you own the text, the **Editions** tab lists all of its editions. For an edition that belongs to
+someone else, you can see its owner and delete it. Ask that owner to share it with you if you need
+to open or edit it.
 
 Deleting an edition does not touch the text or its images, and does not touch any other edition.

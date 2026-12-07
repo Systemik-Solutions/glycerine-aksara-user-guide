@@ -8,13 +8,15 @@ choice is made.
 
 Manage has two scopes, chosen by the switch in its header:
 
-- **Texts** — the manuscripts you own and those with an edition shared with you.
+- **Texts** — the manuscripts you own, texts shared with you, and texts where you own an edition or
+  have an edition shared with you.
 - **Collections** — groupings of texts. See [Collections](/editor/collections).
 
 Under Texts, the list on the left is searchable and can be filtered to a single collection. Each
-entry shows whether the text is public and how many editions and images it holds. Selecting one
-opens it on the right. Your own texts have **Overview**, **Editions**, **Images** and
-**Collections** tabs. Texts shared with you have **Overview**, **Editions** and **Images**.
+entry shows whether the text is public, how many editions are listed for you and how many images
+it holds. Selecting one opens it on the right. Your own texts have **Overview**, **Editions**,
+**Images**, **Collections** and **Share** tabs. Other texts in your list have **Overview**,
+**Editions** and **Images**.
 
 To start work, go to the **Editions** tab and either double-click an edition or use its
 **Open in editor** button.
@@ -23,9 +25,14 @@ To start work, go to the **Editions** tab and either double-click an edition or 
 
 ## What you see
 
-Look for **Shared with you** beside texts and editions you can work on as a collaborator. The rows
-also show the owner's name when available. You can open an edition from its row or from the share
-notification. See [Open a shared edition](/editor/sharing-editions#open-a-shared-edition).
+**Shared with you** marks a shared edition or a text you can access through a text or edition share.
+**Your editions** marks a text you can access because you own an edition there and have no active
+text share. The rows also show the owner's name when available.
+
+With an active text share, use **New edition** to create your own reading. Open an edition you own
+or have been invited to edit from its row. Share notices also offer
+[Open text](/editor/sharing-texts#open-a-shared-text) or
+[Open edition](/editor/sharing-editions#open-a-shared-edition).
 
 ## Being returned to where you were
 

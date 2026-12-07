@@ -26,8 +26,10 @@ is fixed: outline before you lemmatise, lemmatise before you structure. See
 
 ## What is shared and what is yours
 
-New editions start private. Owners can give registered users editing access while the edition is
-private. See [Sharing an edition](/editor/sharing-editions).
+Text owners can give registered users access to create their own editions of a manuscript. See
+[Sharing a text](/editor/sharing-texts). New editions start private, and edition owners can give
+registered users editing access while the edition is private. See
+[Sharing an edition](/editor/sharing-editions).
 
 The Editor also draws on shared reference data:
 
@@ -44,4 +46,5 @@ The Editor also draws on shared reference data:
 - Starting a new manuscript: [Texts](/editor/texts) → [Images](/editor/images) →
   [Editions](/editor/editions).
 - Ready to transcribe: [How an Edition Is Built](/editor/transcription-workflow).
+- Inviting someone to make their own reading: [Sharing a text](/editor/sharing-texts).
 - Working with another editor: [Sharing an edition](/editor/sharing-editions).

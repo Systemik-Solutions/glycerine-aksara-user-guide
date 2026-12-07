@@ -1,8 +1,10 @@
 # Sharing an edition
 
 An edition owner can give other registered Editor users access to work on the same edition. You can
-share a private edition while keeping it private in the Viewer. See
+share a private edition, including an edition of someone else's private text. See
 [Publishing an Edition](/editor/publishing) for public reader access.
+
+To let someone create their own edition of a manuscript, see [Sharing a text](/editor/sharing-texts).
 
 ## Grant access
 
@@ -19,8 +21,8 @@ share a private edition while keeping it private in the Viewer. See
 Open the **Notifications** bell and choose **Open edition** on the share notice. You can also open
 **Manage** → **Texts**, select the shared text, and use **Open in editor** on the edition's row.
 
-Shared texts and editions carry the **Shared with you** tag and show the owner's name when
-available. If you own the text, the shared edition still has the tag in its **Editions** tab.
+The shared edition carries the **Shared with you** tag and shows its owner's name when available.
+The text's tag reflects your [access to the text](/editor/opening#what-you-see).
 
 ## What collaborators can edit
 
@@ -29,7 +31,7 @@ available. If you own the text, the shared edition still has the tag in its **Ed
 | Text and images | View the text's overview, metadata and manuscript images |
 | Edition properties | Edit the name, description, translation and chāyā |
 | Edition content | Add, edit or remove akṣaras, lines, tokens and sequences, including those saved by another editor |
-| Publication and access | The edition owner controls visibility, sharing and deletion |
+| Publication and access | The edition owner controls visibility and sharing. The edition owner and text owner can delete the edition |
 | Lemmas | Link tokens to eligible canonical lemmas and private lemmas belonging to the edition owner. The owner's private lemmas are read-only for collaborators |
 
 New or changed links to custom lemmas in a shared edition use lemmas belonging to the edition

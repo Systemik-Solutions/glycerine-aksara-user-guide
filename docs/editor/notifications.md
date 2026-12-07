@@ -1,7 +1,8 @@
 # Notifications
 
-The **bell** in the header shows edition shares and the outcome of lemma review requests. A badge
-shows the unread count. See [Lemma review](/editor/lemmas#private-canonical-and-the-road-between).
+The **bell** in the header shows text shares, edition shares and the outcome of lemma review
+requests. A badge shows the unread count. See
+[Lemma review](/editor/lemmas#private-canonical-and-the-road-between).
 
 ## Reading them
 
@@ -13,6 +14,13 @@ Read notices stay in the list, so an approval from last month is still there aft
 gone.
 
 **Nothing yet.** means what it says.
+
+## Open a shared text
+
+Select **Open text** in a **Text shared with you** notice to open the text's **Editions** tab in
+Manage. From there you can create an edition you own. The Editor checks the text share each time
+you use the button. If the share has ended, selecting **Open text** shows **Access through this
+text share has ended.** See [Sharing a text](/editor/sharing-texts#remove-access).
 
 ## Open a shared edition
 
