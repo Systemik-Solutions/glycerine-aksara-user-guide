@@ -18,6 +18,8 @@ it holds. Selecting one opens it on the right. Your own texts have **Overview**,
 **Images**, **Collections** and **Share** tabs. Other texts in your list have **Overview**,
 **Editions** and **Images**.
 
+Check **Shared texts only** below the collection filter to show texts owned by someone else.
+
 To start work, go to the **Editions** tab and either double-click an edition or use its
 **Open in editor** button.
 
