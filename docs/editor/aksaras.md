@@ -78,7 +78,7 @@ If the mask is still being made, or failed, the Outline section says so in place
 **Grapheme sequence** — the **+** adds a slot and opens the picker straight away. The picker
 searches from the start of the transliteration, so `k` finds `k`, `k̲`, `kh`, `kh̲`. Each chip can be
 clicked to reselect it, and **Remove grapheme** deletes it. Add the graphemes in the order they are
-read.
+read. If you already know the reading, you can also [type the whole akṣara](#typing-a-whole-aksara).
 
 **Text-critical marks** — apply to the *selected grapheme*, not the whole akṣara. See
 [Text-Critical Marks](/editor/text-critical-marks).
@@ -92,6 +92,34 @@ read.
 | **Notes** | Free text |
 
 Then **Save**.
+
+### Typing a whole akṣara {#typing-a-whole-aksara}
+
+You can use **Type akṣara** when drawing a new sign or editing an existing one.
+
+1. Click **Type akṣara** beside **Grapheme sequence**. A blank field opens above the chips.
+2. Type the transliteration of **one whole akṣara** without spaces. Include
+   [text-critical marks](/editor/text-critical-marks#the-six-marks) if needed.
+3. Click **Parse** or press **Enter**. If the sequence already contains graphemes, the button reads
+   **Replace**. Both **Replace** and **Enter** replace the entire sequence and its marks, including
+   unsaved changes. To add just one grapheme, use **+**.
+
+The Editor takes the longest catalogue match at each step. All three readings below give you
+two chips, `th` (consonant) and `a` (vowel). The brackets tell the Editor which readings are uncertain.
+
+| You type | `th` | `a` |
+| --- | --- | --- |
+| `tha` | Unmarked | Unmarked |
+| `[th]a` | `[ ]` | Unmarked |
+| `[tha]` | `[ ]` | `[ ]` |
+
+The field closes and the first chip is selected. A gold dot identifies each marked chip. Select
+any chip to change it in the picker, adjust its mark or remove it. The outline and akṣara
+properties stay as they were. Parsing only updates the preview. Click **Save** to store the changes.
+
+If the Editor [rejects the reading](/reference/troubleshooting#typing-errors), it highlights the
+problem and leaves the existing chips and marks intact. Correct the text and try again, or press
+**Esc** in the field to discard what you typed.
 
 ## Editing an existing akṣara
 

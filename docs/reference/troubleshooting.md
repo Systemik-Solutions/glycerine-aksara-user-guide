@@ -132,12 +132,25 @@ settings**, or draw a larger shape — only ink inside it is considered. See
 ## I cannot find a grapheme in the picker
 
 **Search for one grapheme, not a syllable.** The catalogue holds individual graphemes only, so `sa`,
-`ka`, and `śu` all return nothing. Search `s`, then add `a` as a second grapheme. See
-[Akṣaras and Graphemes](/editor/aksaras#an-aksara-is-a-sequence-of-graphemes).
+`ka`, and `śu` all return nothing. Search for `s`, then add `a` as a second grapheme. To enter `sa` in one go, click
+[Type akṣara](/editor/aksaras#typing-a-whole-aksara) beside **Grapheme sequence**.
 
 **The vowel carrier is deliberately hidden.** `ʔ` is inserted for you and cannot be chosen. If a
 transliteration shows a diaeresis you did not type — `aï` — that is the carrier being rendered, and
 it is correct. See [The vowel carrier](/concepts/aksaras#the-vowel-carrier).
+
+## Type akṣara rejects my reading {#typing-errors}
+
+The field stays open and the Editor highlights the first problem. The message gives its position
+and suggests a correction. Your current sequence and marks stay intact while you try again.
+
+| Problem | What to do |
+| --- | --- |
+| Space within the akṣara | Enter one akṣara at a time. Write `tha` without a space between `th` and `a`. |
+| Missing or mismatched bracket | For `[tha`, put `]` after `th` if only the consonant is uncertain, or after `a` if both are uncertain. |
+| Empty or nested brackets | Put at least one grapheme inside each pair. Use [one mark per grapheme](/editor/text-critical-marks#the-six-marks). |
+| Unrecognised or ambiguous grapheme | Check the spelling and diacritics. If the reading is ambiguous, press **Esc** and choose the grapheme in the picker. |
+| Unavailable mark | Reload the catalogue or remove the brackets. If the catalogue failed to load, click **Retry**. |
 
 ## The glossary is in the wrong order
 

@@ -13,7 +13,8 @@ onset/nucleus structure, and no rule about what may or may not go inside it.
 ::: warning An akṣara is a sequence of graphemes, not a syllable
 `śu` is not an entry anywhere. It is the akṣara `ś` + `u` — two graphemes recorded in order. The
 catalogue contains only individual graphemes, so searching it for `sa`, `ka` or `śu` returns
-nothing. See [Akṣaras and Graphemes](/editor/aksaras#an-aksara-is-a-sequence-of-graphemes).
+nothing. In the Editor, [Type akṣara](/editor/aksaras#typing-a-whole-aksara) lets you enter `śu`
+in one go and preview the two graphemes before saving.
 :::
 
 This matters beyond the picker. Because the unit is the grapheme, everything that describes the

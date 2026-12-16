@@ -14,23 +14,31 @@ the individual grapheme.*
 This is deliberate. Half an akṣara can be legible and half restored, and only a per-grapheme mark can
 say so.
 
+When you [type a whole akṣara](/editor/aksaras#typing-a-whole-aksara), enclose the graphemes that
+share a mark in one pair of brackets. For example, `[th]a` marks only `th`, while `[tha]` marks
+both `th` and `a`. You can still change either mark separately afterwards.
+
 ## The six marks
 
-| Pill | Meaning | What it records |
-| --- | --- | --- |
-| `[ ]` | **Uncertain reading** | An unclear or partially preserved grapheme whose reading is uncertain |
-| `(* )` | **Editorial restoration of lost text** | A lost grapheme, conjecturally restored by the editor from context, parallel, or other means |
-| `⟨* ⟩` | **Editorial addition of omitted text** | A grapheme the scribe omitted, restored by the editor |
-| `⟪ ⟫` | **Scribal insertion** | Text the scribe omitted and then added as an interlinear insertion |
-| `{ }` | **Editorial deletion of redundant text** | A superfluous grapheme written in error, which the editor ignores |
-| `{{ }}` | **Scribal deletion** | A grapheme the scribe deleted |
+| Pill | You type | Meaning | What it records |
+| --- | --- | --- | --- |
+| `[ ]` | `[tha]` | **Uncertain reading** | An unclear or partially preserved grapheme whose reading is uncertain |
+| `(* )` | `(*tha)` | **Editorial restoration of lost text** | A lost grapheme, conjecturally restored by the editor from context, parallel, or other means |
+| `⟨* ⟩` | `⟨*tha⟩` | **Editorial addition of omitted text** | A grapheme the scribe omitted, restored by the editor |
+| `⟪ ⟫` | `⟪tha⟫` | **Scribal insertion** | Text the scribe omitted and then added as an interlinear insertion |
+| `{ }` | `{tha}` | **Editorial deletion of redundant text** | A superfluous grapheme written in error, which the editor ignores |
+| <code v-pre>{{ }}</code> | <code v-pre>{{tha}}</code> | **Scribal deletion** | A grapheme the scribe deleted |
 
 Hovering a pill shows its full definition.
+
+Include the asterisk in `(*` and `⟨*`. Each grapheme can carry one mark. Different marks can sit
+side by side, as in `[th]{a}`, but cannot be nested. Double braces <code v-pre>{{tha}}</code> count as a single
+scribal deletion mark.
 
 The distinctions worth keeping straight are the ones about *who* did what. `⟨* ⟩` and `⟪ ⟫` both
 cover something the scribe left out — but in `⟨* ⟩` the editor supplies it, and in `⟪ ⟫` the scribe
 themself came back and added it. Likewise `{ }` is the editor setting aside a redundant grapheme,
-while `{{ }}` is the scribe having struck it out.
+while <code v-pre>{{ }}</code> is the scribe having struck it out.
 
 Choosing a mark again clears it.
 
