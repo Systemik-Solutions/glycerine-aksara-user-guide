@@ -132,17 +132,19 @@ settings**, or draw a larger shape — only ink inside it is considered. See
 ## I cannot find a grapheme in the picker
 
 **Search for one grapheme, not a syllable.** The catalogue holds individual graphemes only, so `sa`,
-`ka`, and `śu` all return nothing. Search for `s`, then add `a` as a second grapheme. To enter `sa` in one go, click
-[Type akṣara](/editor/aksaras#typing-a-whole-aksara) beside **Grapheme sequence**.
+`ka`, and `śu` all return nothing. Search for `s`, then add `a` as a second grapheme.
+To [type the whole akṣara](/editor/aksaras#typing-a-whole-aksara), enter `sa` in the
+**Transliteration of the whole akṣara** field above the chips and press **Enter**.
 
 **The vowel carrier is deliberately hidden.** `ʔ` is inserted for you and cannot be chosen. If a
 transliteration shows a diaeresis you did not type — `aï` — that is the carrier being rendered, and
 it is correct. See [The vowel carrier](/concepts/aksaras#the-vowel-carrier).
 
-## Type akṣara rejects my reading {#typing-errors}
+## The Editor rejects my transliteration {#typing-errors}
 
-The field stays open and the Editor highlights the first problem. The message gives its position
-and suggests a correction. Your current sequence and marks stay intact while you try again.
+The Editor keeps your text in the field and highlights the first problem. The message gives its
+position and suggests a correction. Your current sequence and marks stay intact while you try
+again. Press **Esc** in the field to clear the text and the error.
 
 | Problem | What to do |
 | --- | --- |

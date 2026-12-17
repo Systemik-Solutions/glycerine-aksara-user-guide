@@ -95,14 +95,16 @@ Then **Save**.
 
 ### Typing a whole akṣara {#typing-a-whole-aksara}
 
-You can use **Type akṣara** when drawing a new sign or editing an existing one.
+The **Transliteration of the whole akṣara** field is always visible under **Grapheme sequence**,
+above the chips. It starts blank even when you edit an existing akṣara.
 
-1. Click **Type akṣara** beside **Grapheme sequence**. A blank field opens above the chips.
-2. Type the transliteration of **one whole akṣara** without spaces. Include
+1. Type one whole akṣara without spaces. Include
    [text-critical marks](/editor/text-critical-marks#the-six-marks) if needed.
-3. Click **Parse** or press **Enter**. If the sequence already contains graphemes, the button reads
-   **Replace**. Both **Replace** and **Enter** replace the entire sequence and its marks, including
-   unsaved changes. To add just one grapheme, use **+**.
+2. Click **Parse** or press **Enter** to preview the graphemes.
+
+If there are already graphemes, the button reads **Replace**. Clicking it or pressing **Enter**
+replaces the entire sequence and its marks, including unsaved changes. Use **+** to add just one
+grapheme.
 
 The Editor takes the longest catalogue match at each step. All three readings below give you
 two chips, `th` (consonant) and `a` (vowel). The brackets tell the Editor which readings are uncertain.
@@ -113,9 +115,10 @@ two chips, `th` (consonant) and `a` (vowel). The brackets tell the Editor which 
 | `[th]a` | `[ ]` | Unmarked |
 | `[tha]` | `[ ]` | `[ ]` |
 
-The field closes and the first chip is selected. A gold dot identifies each marked chip. Select
-any chip to change it in the picker, adjust its mark or remove it. The outline and akṣara
-properties stay as they were. Parsing only updates the preview. Click **Save** to store the changes.
+After parsing, the field clears and the first chip is selected. A gold dot marks each chip with a
+text-critical mark. Select any chip to change it in the picker, adjust its mark or remove it.
+The outline and akṣara properties stay as they were. Parsing only updates the preview.
+Click **Save** to store the changes.
 
 If the Editor [rejects the reading](/reference/troubleshooting#typing-errors), it highlights the
 problem and leaves the existing chips and marks intact. Correct the text and try again, or press
