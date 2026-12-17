@@ -23,7 +23,9 @@ middle of an akṣara.
 
 ## Drawing an akṣara
 
-In **Akṣaras** mode, the round **Draw** button at the top left of the image arms the polygon tool. Then:
+In **Akṣaras** mode, click **Draw** at the top left of the image or press **P** when the image
+pane has focus. To give it focus, click a blank area of the image. The shortcut is inactive
+while you type in a field.
 
 1. **Click once for each point** around the sign.
 2. **Close the shape** by clicking the first point again, or double-clicking.
@@ -91,7 +93,12 @@ read. If you already know the reading, you can also [type the whole akṣara](#t
 | **Obscuration** | What is in the way — *Scratch*, *Fold*. More than one may be chosen |
 | **Notes** | Free text |
 
-Then **Save**.
+To save a new or edited akṣara, click **Save** or press **Ctrl+Enter** (**⌘+Enter** on Mac)
+while the akṣara editor has focus. Close any open dropdown first. In **Notes**, **Enter** on
+its own starts a new line.
+
+After you save or cancel, focus returns to the image unless you've moved to another control.
+Press **P** to draw the next akṣara without clicking the image again.
 
 ### Typing a whole akṣara {#typing-a-whole-aksara}
 
@@ -100,11 +107,13 @@ above the chips. It starts blank even when you edit an existing akṣara.
 
 1. Type one whole akṣara without spaces. Include
    [text-critical marks](/editor/text-critical-marks#the-six-marks) if needed.
-2. Click **Parse** or press **Enter** to preview the graphemes.
+2. To review the graphemes first, click **Parse** or press **Enter**. To parse and save in one
+   step, click **Save** or press **Ctrl+Enter** (**⌘+Enter** on Mac).
 
-If there are already graphemes, the button reads **Replace**. Clicking it or pressing **Enter**
-replaces the entire sequence and its marks, including unsaved changes. Use **+** to add just one
-grapheme.
+If the akṣara already has graphemes, **Parse** changes to **Replace**. Both previewing and
+saving a typed reading replace the entire sequence and its marks, including unsaved changes.
+To keep the current chips, press **Esc** in the field to clear the typed reading. Use **+** to
+add just one grapheme.
 
 The Editor takes the longest catalogue match at each step. All three readings below give you
 two chips, `th` (consonant) and `a` (vowel). The brackets tell the Editor which readings are uncertain.
@@ -115,20 +124,21 @@ two chips, `th` (consonant) and `a` (vowel). The brackets tell the Editor which 
 | `[th]a` | `[ ]` | Unmarked |
 | `[tha]` | `[ ]` | `[ ]` |
 
-After parsing, the field clears and the first chip is selected. A gold dot marks each chip with a
-text-critical mark. Select any chip to change it in the picker, adjust its mark or remove it.
-The outline and akṣara properties stay as they were. Parsing only updates the preview.
-Click **Save** to store the changes.
+When you preview a reading, the field clears and the first chip is selected. A gold dot marks
+each chip with a text-critical mark. Select any chip to change it in the picker, adjust its mark
+or remove it.
+The outline and akṣara properties stay as they were. Click **Save** or use the save shortcut
+when you're happy with the preview.
 
 If the Editor [rejects the reading](/reference/troubleshooting#typing-errors), it highlights the
-problem and leaves the existing chips and marks intact. Correct the text and try again, or press
-**Esc** in the field to discard what you typed.
+problem and leaves the existing chips and marks intact. Nothing is saved. Correct the text and
+try again, or press **Esc** in the field to discard what you typed.
 
 ## Editing an existing akṣara
 
 Click its outline on the image, or a cut-out in the akṣara table. The editor opens on it, and the
-outline grows **vertex handles** — drag them to correct the shape. Geometry and graphemes are saved
-together by the pane's **Save**.
+outline grows **vertex handles** — drag them to correct the shape. Click **Save** or press
+**Ctrl+Enter** (**⌘+Enter** on Mac) in the akṣara editor to save the outline and graphemes together.
 
 Dragging the body of a selected outline pans the image. To move the whole outline, use
 [Move akṣaras](#moving-aksaras-together).
